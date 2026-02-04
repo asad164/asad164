@@ -1,10 +1,17 @@
-- 👋 Hi, I’m @asad164
-- 👀 I’m interested in Django
-- 🌱 
-- 💞️ I’m looking to collaborate on Django Projects
-- 📫 How to reach me a.zaman.law@gmail.com
+# Social Time Compass
 
-<!---
-asad164/asad164 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Social Time Compass is a mobile app concept that tracks the time you spend on social media, highlights progress against a daily goal, and suggests healthier alternatives like books, movies, podcasts, documentaries, and reading materials.
+
+## Features
+- Track daily social media minutes per platform.
+- View a simple goal comparison with motivational nudges.
+- Explore recommended swaps when you want to step away from endless scrolling.
+
+## Getting Started (Expo)
+```bash
+npm install
+npm run start
+```
+
+## Notes
+This is a lightweight Expo/React Native starter to help you prototype the experience quickly.
